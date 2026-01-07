@@ -1,0 +1,14 @@
+premier-league-manager/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── data/
+│   ├── clubs.json
+│   ├── players.json
+│
+├── engine/
+│   ├── matchEngine.js
+│   ├── fixtureEngine.js
+│   ├── transferAI.js
